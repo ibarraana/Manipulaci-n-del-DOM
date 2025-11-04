@@ -1,0 +1,27 @@
+h1 {
+    color: blue;
+}
+
+.clase4 {
+    background-color: rgb(198, 198, 52);
+    color: black;
+}
+
+.clase1 {
+    background-color: rgb(18, 121, 172);
+    color: white;
+}
+
+.clase2 {
+    background-color: rgb(38, 130, 10);
+    color: white;
+}
+
+.clase3 {
+    background-color: rgb(109, 11, 44);
+    color: white;
+}
+
+.hidden {
+  display: none;
+}

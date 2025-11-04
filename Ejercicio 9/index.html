@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./estilos.css" />
+</head>
+
+<body>
+    <h1>Proyecto tabla de Ana Gabriela Ibarra</h1>
+
+    <br /><br />
+
+    <h3>Ingreso de datos</h3>
+
+    <form id="formulario">
+        Nombre: <input type="text" id="nombre"> <br>
+        Edad: <input type="number" id="edad"> <br>
+        <button type="submit">Agregar</button>
+    </form>
+
+    <br /><br /><br />
+
+    <div>
+        <table id="tabla">
+            <thead>
+                <tr>
+                    <th data-columna="nombre">Nombre (Click para ordenar ASCENDENTE)</th>
+                    <th data-columna="edad">Edad (Click para ordenar DESCENTE)</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpo-tabla">
+            </tbody>
+        </table>
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>

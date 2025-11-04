@@ -1,0 +1,18 @@
+#btnValidar {
+    background-color: blue;
+    color: white;
+}
+
+.input-error {
+    background-color: red;
+    color: white;
+}
+
+form {
+    border: 2px solid black;
+    border-width: 5px;
+}
+
+p {
+    color: red;    
+}
